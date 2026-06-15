@@ -1,0 +1,16 @@
+body{
+    font-family: Arial;
+    margin:40px;
+}
+
+h1{
+    color:blue;
+}
+
+a{
+    margin-left:10px;
+}
+
+li{
+    margin:10px;
+}

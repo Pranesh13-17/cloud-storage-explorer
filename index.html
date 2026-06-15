@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Storage Explorer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Cloud Storage Explorer</h1>
+
+<a href="/upload">Upload File</a>
+
+<h2>Stored Files</h2>
+
+<ul>
+{% for file in files %}
+<li>
+    {{ file }}
+
+    <a href="/download/{{ file }}">
+        Download
+    </a>
+
+    <a href="/delete/{{ file }}">
+        Delete
+    </a>
+</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
